@@ -3,8 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Dev Bhola | Founder &amp; Meta Ads Performance Specialist</title>
-  <meta name="description" content="Portfolio of Dev Bhola, 4-year digital marketing veteran, Meta Ads performance specialist, and Founder of Dovix Media. Scaling 7-figure brands with high-ROAS paid acquisition.">
+  <title>Dev Bhola | Founder of Dovix Media &amp; Meta Ads Performance Specialist</title>
+  <meta name="description" content="Dev Bhola is a 4-year digital marketing veteran, Meta Ads performance specialist, and Founder of Dovix Media. Scaling 7-figure brands with data-driven creative testing and high-ROAS systems.">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="128x128" href="assets/favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+  <link rel="shortcut icon" href="assets/favicon.png">
   
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -24,7 +30,8 @@
             brandBlue: '#2563eb',
             brandIndigo: '#4f46e5',
             brandPurple: '#7c3aed',
-            brandEmerald: '#059669'
+            brandEmerald: '#059669',
+            brandCyan: '#0284c7'
           }
         }
       }
@@ -33,23 +40,21 @@
 </head>
 <body class="bg-slate-50 text-slate-800 antialiased selection:bg-blue-600 selection:text-white">
 
-  <!-- Ambient Light Mesh & Grid -->
+  <!-- Ambient Light Mesh & Cyber Grid -->
   <div class="ambient-mesh"></div>
   <div class="cyber-grid"></div>
 
-  <!-- FLOATING PILL NAVBAR (Modern Apple/Linear Light Style) -->
+  <!-- FLOATING PILL NAVBAR -->
   <header class="floating-pill-nav">
     <div class="flex items-center justify-between gap-2 sm:gap-4">
       
-      <!-- Highlighted Brand Logo & Identity (Dev Bhola) -->
+      <!-- Brand Identity (Dev Bhola) -->
       <a href="#" class="flex items-center gap-2 sm:gap-2.5 group shrink-0">
-        <div class="w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-gradient-to-br from-blue-600 via-indigo-600 to-purple-600 p-[1.5px] shadow-md shadow-blue-500/20 group-hover:scale-105 transition duration-300 shrink-0">
-          <div class="w-full h-full bg-white rounded-full flex items-center justify-center font-bold text-xs text-blue-600 tracking-wider">
-            DB
-          </div>
+        <div class="w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-gradient-to-br from-blue-600 via-indigo-600 to-purple-600 p-[1.5px] shadow-md shadow-blue-500/20 group-hover:scale-105 transition duration-300 shrink-0 overflow-hidden">
+          <img src="assets/favicon.png" alt="Dev Bhola Logo" class="w-full h-full object-cover rounded-full">
         </div>
         
-        <!-- Highlighted Dev Bhola Single-Line Name -->
+        <!-- Dev Bhola Single-Line Name -->
         <div class="header-dev-highlight whitespace-nowrap shrink-0">
           <span class="header-name-gradient whitespace-nowrap">Dev Bhola</span>
         </div>
@@ -61,188 +66,233 @@
         <a href="#services" class="hover:text-blue-600 transition">Capabilities</a>
         <a href="#simulator" class="hover:text-blue-600 transition">ROAS Simulator</a>
         <a href="#case-studies" class="hover:text-blue-600 transition">Case Studies</a>
-        <a href="#process" class="hover:text-blue-600 transition">Process</a>
+        <a href="#process" class="hover:text-blue-600 transition">Scaling Engine</a>
+        <a href="#faq" class="hover:text-blue-600 transition">FAQ</a>
       </nav>
 
       <!-- Action Buttons -->
       <div class="flex items-center gap-1.5 sm:gap-3 shrink-0">
-        <!-- Direct WhatsApp Link in Navbar (desktop/tablet) -->
+        <!-- Direct WhatsApp Link (Desktop/Tablet) -->
         <a href="https://wa.me/916267777534?text=Hi%20Dev!%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20discuss%20scaling%20our%20Meta%20Ads." 
            target="_blank" 
            rel="noopener noreferrer" 
-           class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-xs font-semibold hover:bg-emerald-100 transition shadow-sm shrink-0"
+           class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-xs font-semibold hover:bg-emerald-100 transition shadow-sm shrink-0"
            title="Chat with Dev Bhola on WhatsApp">
           <i data-lucide="message-circle" class="w-3.5 h-3.5 text-emerald-600"></i>
           <span>WhatsApp</span>
         </a>
 
-        <!-- Free Consultation Button (Compact on Mobile) -->
+        <!-- Free Consultation Button -->
         <button class="trigger-audit-modal btn-modern-primary navbar-cta-btn">
           <i data-lucide="calendar" class="w-3 h-3 sm:w-3.5 sm:h-3.5"></i>
           <span>Free Consultation</span>
         </button>
 
-        <button id="mobile-menu-btn" class="md:hidden p-1 sm:p-1.5 text-slate-600 hover:text-slate-900 rounded-lg hover:bg-slate-100 transition shrink-0" aria-label="Toggle Menu">
+        <!-- Mobile Menu Toggle Button -->
+        <button id="mobile-menu-btn" class="md:hidden p-1.5 text-slate-600 hover:text-slate-900 rounded-lg hover:bg-slate-100 transition shrink-0" aria-label="Toggle Menu">
           <i data-lucide="menu" class="w-5 h-5"></i>
         </button>
       </div>
 
     </div>
 
-    <!-- Mobile Dropdown Menu -->
+    <!-- Mobile Dropdown Drawer -->
     <div id="mobile-menu" class="hidden md:hidden pt-4 pb-2 border-t border-slate-200 mt-3 space-y-2 text-sm font-medium">
-      <a href="#about" class="mobile-nav-link block py-1.5 text-slate-600 hover:text-blue-600">About Dev Bhola</a>
-      <a href="#services" class="mobile-nav-link block py-1.5 text-slate-600 hover:text-blue-600">Agency Capabilities</a>
-      <a href="#simulator" class="mobile-nav-link block py-1.5 text-slate-600 hover:text-blue-600">ROAS Simulator</a>
-      <a href="#case-studies" class="mobile-nav-link block py-1.5 text-slate-600 hover:text-blue-600">Case Studies</a>
-      <a href="#process" class="mobile-nav-link block py-1.5 text-slate-600 hover:text-blue-600">Scaling Process</a>
+      <a href="#about" class="mobile-nav-link block py-1.5 text-slate-700 hover:text-blue-600">About Dev Bhola</a>
+      <a href="#services" class="mobile-nav-link block py-1.5 text-slate-700 hover:text-blue-600">Agency Capabilities</a>
+      <a href="#simulator" class="mobile-nav-link block py-1.5 text-slate-700 hover:text-blue-600">ROAS Simulator (₹)</a>
+      <a href="#case-studies" class="mobile-nav-link block py-1.5 text-slate-700 hover:text-blue-600">Verified Case Studies</a>
+      <a href="#process" class="mobile-nav-link block py-1.5 text-slate-700 hover:text-blue-600">4-Step Scaling Engine</a>
+      <a href="#faq" class="mobile-nav-link block py-1.5 text-slate-700 hover:text-blue-600">Frequently Asked Questions</a>
+      
       <div class="pt-3 flex flex-col gap-2">
         <a href="https://wa.me/916267777534?text=Hi%20Dev!%20Let's%20connect%20regarding%20Meta%20Ads." target="_blank" class="w-full flex items-center justify-center gap-2 py-2.5 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 text-xs font-bold shadow-sm">
           <i data-lucide="message-circle" class="w-4 h-4 text-emerald-600"></i>
           <span>Chat on WhatsApp (+91 62677 77534)</span>
         </a>
         <button class="trigger-audit-modal w-full btn-modern-primary justify-center text-xs py-2.5">
-          <span>Book Free Consultation</span>
+          <span>Book Free Consultation Call</span>
         </button>
       </div>
     </div>
   </header>
 
   <!-- MAIN WRAPPER -->
-  <main class="relative z-10 pt-32 sm:pt-36">
+  <main class="relative z-10 pt-28 sm:pt-36">
 
-    <!-- HERO SECTION: ULTRA-MODERN BENTO INTRODUCTION -->
-    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
+    <!-- HERO SECTION: REPLICATING EXACT MOCKUP WITH DEV BHOLA HERO PHOTO -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4 pb-16">
       
-      <!-- Top Pill Status -->
-      <div class="flex justify-center mb-6">
-        <div class="badge-modern shadow-sm">
-          <span class="pulsing-indicator"></span>
-          <span>4+ Years in Digital Marketing &bull; Founder of Dovix Media</span>
-        </div>
-      </div>
-
-      <!-- Main Catchy Editorial Headline -->
-      <div class="text-center max-w-4xl mx-auto space-y-6">
-        <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight leading-[1.08] text-slate-900">
-          Engineering High-ROAS <span class="gradient-accent">Meta Ad Systems</span> For Scaling Brands.
-        </h1>
-
-        <p class="text-base sm:text-xl text-slate-600 max-w-2xl mx-auto font-normal leading-relaxed">
-          I am <strong class="text-slate-900 font-semibold">Dev Bhola</strong>, Meta Ads specialist &amp; founder of <strong class="text-blue-600 font-semibold">Dovix Media</strong>. We replace guesswork and ad fatigue with data-driven creative architectures that consistently print high net margins.
-        </p>
-
-        <!-- CTA Buttons -->
-        <div class="flex flex-wrap items-center justify-center gap-4 pt-3">
-          <button class="trigger-audit-modal btn-modern-primary text-sm sm:text-base px-8 py-4">
-            <i data-lucide="calendar" class="w-4 h-4"></i>
-            <span>Book Free Consultation</span>
-          </button>
-          
-          <a href="https://wa.me/916267777534?text=Hi%20Dev!%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20discuss%20scaling%20our%20Meta%20Ads." 
-             target="_blank" 
-             class="btn-modern-ghost text-sm sm:text-base px-7 py-4 text-emerald-700 border-emerald-300 hover:border-emerald-400 hover:bg-emerald-50/50">
-            <i data-lucide="message-circle" class="w-4 h-4 text-emerald-600"></i>
-            <span>Chat On WhatsApp</span>
-          </a>
-        </div>
-      </div>
-
-      <!-- HERO BENTO GRID PREVIEW -->
-      <div class="mt-14 grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
         
-        <!-- Bento 1: Live Meta Ads Dashboard (8 cols) -->
-        <div class="lg:col-span-8 bento-card spotlight-card p-4 sm:p-6 flex flex-col justify-between">
-          <div class="flex items-center justify-between pb-4 mb-3 border-b border-slate-100 text-xs">
-            <div class="flex items-center gap-2">
-              <span class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse"></span>
-              <!-- REPLACED SECTION TITLE -->
-              <span class="font-mono text-slate-800 font-bold">Dev Bhola Growth Lab &bull; Real-Time Meta Performance</span>
-            </div>
-            <span class="px-2.5 py-0.5 rounded-full bg-blue-50 text-blue-700 border border-blue-200 font-mono text-[11px] font-semibold">
-              Advantage+ CAPI
+        <!-- Left Column: Copy & Actions (7 cols) -->
+        <div class="lg:col-span-7 space-y-6 text-left">
+          
+          <!-- Top Pill Badge: Meta Ads Expert | 4+ Years Experience -->
+          <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/95 border border-slate-200/90 shadow-sm text-xs font-semibold text-slate-700">
+            <span class="flex items-center gap-1.5 text-blue-600 font-bold">
+              <svg class="w-4 h-4 fill-current text-blue-600" viewBox="0 0 24 24">
+                <path d="M12 9.4c-1.3-1.6-3.1-2.6-5.1-2.6C3.1 6.8 0 9.8 0 13.5s3.1 6.7 6.9 6.7c2 0 3.8-1 5.1-2.6 1.3 1.6 3.1 2.6 5.1 2.6 3.8 0 6.9-3 6.9-6.7s-3.1-6.7-6.9-6.7c-2 0-3.8 1-5.1 2.6zm-5.1 8.8c-2.7 0-4.9-2.2-4.9-4.7s2.2-4.7 4.9-4.7c1.7 0 3.2.9 4.1 2.3-.9 1.4-2.4 2.3-4.1 2.3v4.8zm10.2 0c-1.7 0-3.2-.9-4.1-2.3.9-1.4 2.4-2.3 4.1-2.3v-4.8c2.7 0 4.9 2.2 4.9 4.7s-2.2 4.7-4.9 4.7z"/>
+              </svg>
+              <span>Meta Ads Expert</span>
+            </span>
+            <span class="text-slate-300">|</span>
+            <span class="flex items-center gap-1.5 text-emerald-600 font-bold">
+              <i data-lucide="shield-check" class="w-3.5 h-3.5 text-emerald-600"></i>
+              <span>4+ Years Experience</span>
             </span>
           </div>
 
-          <!-- Dashboard / Meta Ads Expert Banner Container -->
-          <div class="relative rounded-2xl overflow-hidden group shadow-md border border-slate-200 cursor-pointer trigger-audit-modal">
-            <img src="assets/meta_ads_dashboard.jpg" alt="Dev Bhola - Meta Ads Expert" class="w-full h-auto object-cover rounded-xl transition duration-500 group-hover:scale-[1.01]">
+          <!-- Main High-Converting Headline with Curved Brush Underline -->
+          <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 tracking-tight leading-[1.18]">
+            Proudly Established in Bhopal, MP
+            <span class="block mt-1 sm:mt-2 text-slate-900">
+              DOVIXMEDIA <span class="relative inline-block text-blue-600">by Dev Bhola<svg class="hero-brush-stroke text-indigo-500" viewBox="0 0 250 14" fill="none" preserveAspectRatio="none"><path d="M4 10C70 3 180 2 246 8" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg></span>
+            </span>
+          </h1>
+
+          <!-- Call to Action -->
+          <div class="flex flex-wrap items-center gap-3.5 pt-2">
+            <a href="https://wa.me/916267777534?text=Hi%20Dev!%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20discuss%20scaling%20our%20Meta%20Ads." 
+               target="_blank" 
+               class="inline-flex items-center gap-2.5 px-8 py-4 rounded-full bg-emerald-600 text-white font-bold text-sm sm:text-base hover:bg-emerald-500 transition shadow-lg shadow-emerald-600/25">
+              <i data-lucide="message-circle" class="w-5 h-5 text-white"></i>
+              <span>WhatsApp Dev (+15m reply)</span>
+            </a>
           </div>
 
-          <div class="grid grid-cols-3 gap-3 pt-4 mt-2 border-t border-slate-100 text-center text-xs">
-            <div class="p-2.5 rounded-xl bg-slate-50 border border-slate-100">
-              <span class="text-slate-500 block text-[11px]">Framework</span>
-              <span class="font-bold text-slate-800">Full-Funnel ASC</span>
+          <!-- Rating & Trust Proof Strip -->
+          <div class="flex flex-wrap items-center gap-3 pt-2 text-xs sm:text-sm text-slate-600 font-semibold">
+            <div class="flex items-center gap-1.5">
+              <span class="text-amber-500 font-bold text-sm">★★★★★</span>
+              <span class="text-slate-800 font-bold">4.9/5 From 1k+ Clients</span>
             </div>
-            <div class="p-2.5 rounded-xl bg-slate-50 border border-slate-100">
-              <span class="text-slate-500 block text-[11px]">Creative Testing</span>
-              <span class="font-bold text-purple-700">Hook-Hold-Convert</span>
+            <span class="text-slate-300">|</span>
+            <div class="flex items-center gap-1.5 text-slate-700">
+              <i data-lucide="shield-check" class="w-4 h-4 text-blue-600"></i>
+              <span>100% Result Driven</span>
             </div>
-            <div class="p-2.5 rounded-xl bg-slate-50 border border-slate-100">
-              <span class="text-slate-500 block text-[11px]">Match Quality</span>
-              <span class="font-bold text-emerald-700">100% CAPI Sync</span>
+            <span class="text-slate-300">|</span>
+            <div class="flex items-center gap-1.5 text-slate-700">
+              <i data-lucide="zap" class="w-4 h-4 text-emerald-600"></i>
+              <span>24/7 Support</span>
             </div>
           </div>
+
         </div>
 
-        <!-- Bento 2: Dev Bhola Founder Profile (4 cols) -->
-        <div class="lg:col-span-4 bento-card spotlight-card p-6 flex flex-col justify-between space-y-6">
-          <div class="space-y-4">
-            <div class="relative rounded-2xl overflow-hidden aspect-[4/5] sm:aspect-square border border-slate-200 group shadow-md">
-              <img src="assets/founder.jpg" alt="Dev Bhola - Founder Dovix Media" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-500">
-              <div class="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/20 to-transparent"></div>
-              
-              <div class="absolute bottom-3 left-3 right-3 flex items-center justify-between">
-                <div>
-                  <h3 class="text-base font-bold text-white flex items-center gap-1.5">
-                    Dev Bhola
-                    <i data-lucide="check-circle-2" class="w-4 h-4 text-blue-400"></i>
-                  </h3>
-                  <p class="text-xs text-slate-200">Founder &bull; Dovix Media</p>
-                </div>
-                <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-blue-500/30 text-blue-200 border border-blue-400/40">
-                  4 Yrs Exp
-                </span>
+        <!-- Right Column: Visual Showcase using Image 2 (5 cols) -->
+        <div class="lg:col-span-5">
+          <div class="hero-card-container relative max-w-md mx-auto lg:max-w-none">
+            
+            <!-- Soft Ambient Backlight Glow -->
+            <div class="absolute -inset-4 bg-gradient-to-tr from-blue-600/30 via-indigo-500/25 to-purple-600/20 rounded-[38px] blur-2xl -z-10"></div>
+            
+            <!-- Floating Meta 3D Badge (Top Right) -->
+            <div class="float-badge-top absolute -top-4 -right-2 sm:-top-5 sm:-right-4 bg-white/95 backdrop-blur-md p-3 sm:p-3.5 rounded-2xl shadow-xl border border-blue-100 flex items-center gap-3 z-20">
+              <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-blue-600 to-indigo-600 flex items-center justify-center text-white shadow-md shadow-blue-500/30">
+                <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+                  <path d="M12 9.4c-1.3-1.6-3.1-2.6-5.1-2.6C3.1 6.8 0 9.8 0 13.5s3.1 6.7 6.9 6.7c2 0 3.8-1 5.1-2.6 1.3 1.6 3.1 2.6 5.1 2.6 3.8 0 6.9-3 6.9-6.7s-3.1-6.7-6.9-6.7c-2 0-3.8 1-5.1 2.6zm-5.1 8.8c-2.7 0-4.9-2.2-4.9-4.7s2.2-4.7 4.9-4.7c1.7 0 3.2.9 4.1 2.3-.9 1.4-2.4 2.3-4.1 2.3v4.8zm10.2 0c-1.7 0-3.2-.9-4.1-2.3.9-1.4 2.4-2.3 4.1-2.3v-4.8c2.7 0 4.9 2.2 4.9 4.7s-2.2 4.7-4.9 4.7z"/>
+                </svg>
+              </div>
+              <div class="text-left">
+                <div class="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Official Expertise</div>
+                <div class="text-xs sm:text-sm font-bold text-slate-900">Meta Ads Architect</div>
               </div>
             </div>
 
-            <!-- Direct Contact Chips in Profile -->
-            <div class="space-y-2">
-              <a href="mailto:devbhola.in@gmail.com" class="p-2.5 rounded-xl bg-slate-50 border border-slate-200 hover:border-blue-400 flex items-center gap-2.5 text-xs text-slate-700 transition group shadow-sm">
-                <i data-lucide="mail" class="w-4 h-4 text-blue-600 group-hover:scale-110 transition"></i>
-                <span class="truncate font-medium">devbhola.in@gmail.com</span>
-              </a>
-              <a href="https://wa.me/916267777534" target="_blank" class="p-2.5 rounded-xl bg-slate-50 border border-slate-200 hover:border-emerald-400 flex items-center gap-2.5 text-xs text-slate-700 transition group shadow-sm">
-                <i data-lucide="message-circle" class="w-4 h-4 text-emerald-600 group-hover:scale-110 transition"></i>
-                <span class="font-medium">+91 62677 77534 (WhatsApp)</span>
-              </a>
+            <!-- Dev Bhola High-Res Portrait Frame (Image 2) -->
+            <div class="hero-photo-frame aspect-square max-w-[460px] mx-auto border-2 border-white/80 shadow-2xl rounded-3xl overflow-hidden">
+              <img src="assets/dev_bhola_hero.jpg" alt="Dev Bhola - Founder of Dovix Media & Meta Ads Expert" class="w-full h-full object-cover">
             </div>
 
-            <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 space-y-1">
-              <span class="text-[11px] font-bold uppercase tracking-wider text-slate-500">Core Belief</span>
-              <p class="text-xs text-slate-600 italic leading-relaxed">
-                &ldquo;You don't win on Meta by tricking algorithms with hacks. You win with relentless creative angle testing and sound unit economics.&rdquo;
-              </p>
+            <!-- Floating Live ROAS Badge (Bottom Left) -->
+            <div class="float-badge-bottom absolute -bottom-5 -left-2 sm:-bottom-6 sm:-left-4 bg-white/95 backdrop-blur-md p-3 sm:p-3.5 rounded-2xl shadow-xl border border-emerald-100 flex items-center gap-3 z-20">
+              <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-500 to-teal-600 flex items-center justify-center text-white shadow-md shadow-emerald-500/30">
+                <i data-lucide="trending-up" class="w-5 h-5"></i>
+              </div>
+              <div class="text-left">
+                <div class="text-xs sm:text-sm font-bold text-slate-900 flex items-center gap-1.5">
+                  <span>+340% ROAS</span>
+                  <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                </div>
+                <div class="text-[10px] text-slate-500 font-medium">Real-Time Scaling</div>
+              </div>
             </div>
-          </div>
 
-          <div class="grid grid-cols-2 gap-2">
-            <a href="https://wa.me/916267777534?text=Hi%20Dev!%20Let's%20connect%20regarding%20Meta%20Ads." target="_blank" class="btn-modern-ghost justify-center text-xs py-2.5 text-emerald-700 border-emerald-300 hover:bg-emerald-50">
-              <i data-lucide="message-circle" class="w-3.5 h-3.5 text-emerald-600"></i>
-              <span>WhatsApp</span>
-            </a>
-            <a href="mailto:devbhola.in@gmail.com" class="btn-modern-ghost justify-center text-xs py-2.5 text-blue-700 border-blue-300 hover:bg-blue-50">
-              <i data-lucide="mail" class="w-3.5 h-3.5 text-blue-600"></i>
-              <span>Email Dev</span>
-            </a>
+            <!-- Floating Vertical Social Stack (Right Edge) -->
+            <div class="absolute top-1/2 -right-4 -translate-y-1/2 hidden sm:flex flex-col gap-2.5 z-20">
+              <div class="w-9 h-9 rounded-xl bg-blue-600 text-white flex items-center justify-center shadow-md shadow-blue-600/30 hover:scale-110 transition cursor-pointer" title="Facebook Ads Expert">
+                <i data-lucide="facebook" class="w-4 h-4"></i>
+              </div>
+              <div class="w-9 h-9 rounded-xl bg-gradient-to-tr from-amber-500 via-pink-600 to-purple-600 text-white flex items-center justify-center shadow-md shadow-pink-600/30 hover:scale-110 transition cursor-pointer" title="Instagram Reels & Ads">
+                <i data-lucide="instagram" class="w-4 h-4"></i>
+              </div>
+              <div class="w-9 h-9 rounded-xl bg-emerald-500 text-white flex items-center justify-center shadow-md shadow-emerald-500/30 hover:scale-110 transition cursor-pointer" title="WhatsApp Direct Consultation">
+                <i data-lucide="message-circle" class="w-4 h-4"></i>
+              </div>
+            </div>
+
           </div>
+        </div>
+
+      </div>
+
+      <!-- BOTTOM HORIZONTAL FEATURE RIBBON (DIRECT FROM REFERENCE DESIGN) -->
+      <div class="mt-14 hero-feature-ribbon p-4 sm:p-5 flex flex-col md:flex-row items-center justify-between gap-4 sm:gap-6">
+        
+        <!-- Feature 1: Scaling Architecture -->
+        <div class="flex items-center gap-3 w-full md:w-auto text-left">
+          <div class="w-10 h-10 rounded-xl bg-blue-50 border border-blue-100 flex items-center justify-center text-blue-600 shrink-0">
+            <i data-lucide="bar-chart-3" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <div class="text-[10px] sm:text-xs font-semibold text-slate-400 uppercase tracking-wider">Scaling Architecture</div>
+            <div class="text-xs sm:text-sm font-bold text-slate-900">Advantage+ Full Funnel</div>
+          </div>
+        </div>
+
+        <div class="hidden md:block h-8 w-[1px] bg-slate-200"></div>
+
+        <!-- Feature 2: Creative Testing -->
+        <div class="flex items-center gap-3 w-full md:w-auto text-left">
+          <div class="w-10 h-10 rounded-xl bg-purple-50 border border-purple-100 flex items-center justify-center text-purple-600 shrink-0">
+            <i data-lucide="target" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <div class="text-[10px] sm:text-xs font-semibold text-slate-400 uppercase tracking-wider">Creative Testing</div>
+            <div class="text-xs sm:text-sm font-bold text-slate-900">Hook-Hold-Convert Scripts</div>
+          </div>
+        </div>
+
+        <div class="hidden md:block h-8 w-[1px] bg-slate-200"></div>
+
+        <!-- Feature 3: Server Verifiability -->
+        <div class="flex items-center gap-3 w-full md:w-auto text-left">
+          <div class="w-10 h-10 rounded-xl bg-emerald-50 border border-emerald-100 flex items-center justify-center text-emerald-600 shrink-0">
+            <i data-lucide="shield-check" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <div class="text-[10px] sm:text-xs font-semibold text-slate-400 uppercase tracking-wider">Server Verifiability</div>
+            <div class="text-xs sm:text-sm font-bold text-slate-900">100% CAPI First Party</div>
+          </div>
+        </div>
+
+        <div class="hidden md:block h-8 w-[1px] bg-slate-200"></div>
+
+        <!-- Feature 4: Meta Ads Official Badge -->
+        <div class="flex items-center gap-2 px-4 py-2.5 rounded-xl bg-blue-50 border border-blue-200 text-blue-700 font-bold text-xs sm:text-sm w-full md:w-auto justify-center shadow-sm">
+          <svg class="w-4 h-4 fill-current text-blue-600" viewBox="0 0 24 24">
+            <path d="M12 9.4c-1.3-1.6-3.1-2.6-5.1-2.6C3.1 6.8 0 9.8 0 13.5s3.1 6.7 6.9 6.7c2 0 3.8-1 5.1-2.6 1.3 1.6 3.1 2.6 5.1 2.6 3.8 0 6.9-3 6.9-6.7s-3.1-6.7-6.9-6.7c-2 0-3.8 1-5.1 2.6zm-5.1 8.8c-2.7 0-4.9-2.2-4.9-4.7s2.2-4.7 4.9-4.7c1.7 0 3.2.9 4.1 2.3-.9 1.4-2.4 2.3-4.1 2.3v4.8zm10.2 0c-1.7 0-3.2-.9-4.1-2.3.9-1.4 2.4-2.3 4.1-2.3v-4.8c2.7 0 4.9 2.2 4.9 4.7s-2.2 4.7-4.9 4.7z"/>
+          </svg>
+          <span>Meta Ads</span>
         </div>
 
       </div>
 
     </section>
 
-    <!-- KEY STATS STRIP (With Indian Rupees ₹) -->
+    <!-- KEY STATS & PROOF STRIP (With Indian Rupees ₹) -->
     <section id="metrics-strip" class="py-12 border-y border-slate-200 bg-white shadow-sm">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
@@ -251,251 +301,295 @@
             <div class="text-4xl sm:text-5xl font-extrabold text-slate-900 font-mono">
               <span class="count-up" data-target="4" data-suffix="+">4+</span>
             </div>
-            <div class="text-xs font-bold uppercase tracking-wider text-blue-600 mt-1">Years In Digital Marketing</div>
-            <p class="text-[11px] text-slate-500">Battle-tested in the trenches</p>
+            <div class="text-xs font-bold uppercase tracking-wider text-blue-600 mt-1">Years Media Buying</div>
+            <p class="text-[11px] text-slate-500">Battle-tested in the ad trenches</p>
           </div>
 
           <div class="p-4">
-            <!-- RUPEES SIGN IN STATS -->
             <div class="text-4xl sm:text-5xl font-extrabold text-purple-700 font-mono">
               <span class="count-up" data-target="3.5" data-prefix="₹" data-suffix=" Cr+" data-decimals="1">₹3.5 Cr+</span>
             </div>
             <div class="text-xs font-bold uppercase tracking-wider text-purple-700 mt-1">Profitable Ad Spend</div>
-            <p class="text-[11px] text-slate-500">Scaled across multiple industries</p>
+            <p class="text-[11px] text-slate-500">Scaled across e-com &amp; lead gen</p>
           </div>
 
           <div class="p-4">
             <div class="text-4xl sm:text-5xl font-extrabold text-emerald-600 font-mono">
               <span class="count-up" data-target="5.2" data-suffix="x" data-decimals="1">5.2x</span>
             </div>
-            <div class="text-xs font-bold uppercase tracking-wider text-emerald-600 mt-1">Average Campaign ROAS</div>
-            <p class="text-[11px] text-slate-500">Top quartile performance</p>
+            <div class="text-xs font-bold uppercase tracking-wider text-emerald-600 mt-1">Average Blended ROAS</div>
+            <p class="text-[11px] text-slate-500">Top-quartile profit performance</p>
           </div>
 
           <div class="p-4">
             <div class="text-4xl sm:text-5xl font-extrabold text-cyan-600 font-mono">
               <span class="count-up" data-target="45" data-suffix="+">45+</span>
             </div>
-            <div class="text-xs font-bold uppercase tracking-wider text-cyan-600 mt-1">Scaled Brand Accounts</div>
-            <p class="text-[11px] text-slate-500">E-Commerce &amp; Lead Gen</p>
+            <div class="text-xs font-bold uppercase tracking-wider text-cyan-600 mt-1">Brands Scaled</div>
+            <p class="text-[11px] text-slate-500">D2C, Fashion &amp; High-Ticket</p>
           </div>
 
         </div>
       </div>
     </section>
 
-    <!-- ABOUT DEV BHOLA & THE DOVIX MEDIA STORY -->
-    <section id="about" class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      
-      <div class="max-w-2xl mb-12">
-        <div class="badge-modern mb-3 shadow-sm">
-          <i data-lucide="shield-check" class="w-3.5 h-3.5 text-blue-600"></i>
-          <span>The Founder's Journey</span>
+    <!-- SECTION: WHY 90% OF BRANDS FAIL ON META ADS -->
+    <section class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto space-y-3 mb-14">
+        <div class="badge-modern badge-purple shadow-sm">
+          <i data-lucide="alert-triangle" class="w-3.5 h-3.5 text-purple-600"></i>
+          <span>The Diagnostic Breakdown</span>
         </div>
         <h2 class="text-3xl sm:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight">
-          Why I Built Dovix Media After 4 Years in the Trenches.
+          Why 90% of Brands Bleed Ad Spend on Meta
         </h2>
+        <p class="text-sm sm:text-base text-slate-600">
+          The advertising landscape changed permanently. What worked 2 years ago now incinerates cash. Here is why most ad accounts stall:
+        </p>
       </div>
 
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
         
-        <!-- Story Narrative (7 cols) -->
-        <div class="lg:col-span-7 space-y-6 text-slate-600 leading-relaxed text-sm sm:text-base">
-          <p>
-            I am <strong class="text-slate-900 font-semibold">Dev Bhola</strong>. Four years ago, I fell in love with the intersection of data analytics, behavioural psychology, and paid customer acquisition. When Apple dropped iOS 14.5 and the entire digital advertising landscape went into panic, I didn't abandon paid ads—I dove into the mechanics of how Meta's machine learning actually operates.
+        <!-- Pitfall 1 -->
+        <div class="bento-card p-6 sm:p-8 space-y-4 border-t-4 border-t-red-500">
+          <div class="w-12 h-12 rounded-2xl bg-red-50 border border-red-200 flex items-center justify-center text-red-600 font-mono font-bold text-lg">
+            01
+          </div>
+          <h3 class="text-lg font-bold text-slate-900">Audience Micro-Targeting Trap</h3>
+          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+            Splitting budgets into 15 narrow interest groups restricts Meta's algorithm. When CPMs spike, the account dies from high ad frequency and audience overlap.
           </p>
-          <p>
-            Over the course of 48 months, I have personally managed and audited high-spending ad accounts. What I found was startling: <strong class="text-slate-900">traditional bloated marketing agencies were charging huge monthly retainers</strong> just to pass the client’s campaigns to untrained interns who let campaigns rot with ad fatigue.
-          </p>
-          <p>
-            That is why I created <strong class="text-blue-600 font-semibold">Dovix Media</strong>. We are a specialized, agile growth partnership. When you work with Dovix Media, you get direct founder-level media buying expertise, ruthless creative testing sprints, and a relentless focus on bottom-line bank balance.
-          </p>
-
-          <!-- 4-Year Milestone Cards -->
-          <div class="pt-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
-            <div class="p-4 rounded-2xl bg-white border border-slate-200 shadow-sm space-y-1">
-              <span class="text-xs font-bold text-blue-600 font-mono">2022 &bull; Foundations</span>
-              <h4 class="text-sm font-bold text-slate-900">Algorithm &amp; Tracking Mastery</h4>
-              <p class="text-xs text-slate-500">Deep-dive into Meta Pixel, server-side CAPI events, and unit economics.</p>
-            </div>
-
-            <div class="p-4 rounded-2xl bg-white border border-slate-200 shadow-sm space-y-1">
-              <span class="text-xs font-bold text-purple-600 font-mono">2023 &bull; Creative Engine</span>
-              <h4 class="text-sm font-bold text-slate-900">UGC &amp; Hook Testing Architecture</h4>
-              <p class="text-xs text-slate-500">Cracked 3-second hook variations and scaled D2C brands past multiple lakhs per month.</p>
-            </div>
-
-            <div class="p-4 rounded-2xl bg-white border border-slate-200 shadow-sm space-y-1">
-              <span class="text-xs font-bold text-emerald-600 font-mono">2024 &bull; Dovix Media</span>
-              <h4 class="text-sm font-bold text-slate-900">Agency Launch &amp; Direct Access</h4>
-              <p class="text-xs text-slate-500">Founded Dovix Media to provide boutique, high-touch founder-to-founder scaling.</p>
-            </div>
-
-            <div class="p-4 rounded-2xl bg-white border border-slate-200 shadow-sm space-y-1">
-              <span class="text-xs font-bold text-cyan-600 font-mono">2025-2026 &bull; High Scale</span>
-              <h4 class="text-sm font-bold text-slate-900">Advantage+ &amp; Broad Architecture</h4>
-              <p class="text-xs text-slate-500">Deploying automated AI testing matrices yielding reliable 4.5x - 7x ROAS.</p>
-            </div>
+          <div class="pt-2 text-xs font-semibold text-emerald-700 flex items-center gap-1.5">
+            <i data-lucide="check-circle-2" class="w-4 h-4"></i> The Dev Bhola Fix: Broad + Advantage+ Shopping
           </div>
         </div>
 
-        <!-- Comparison Bento: Traditional Agency vs Dovix Media (5 cols) -->
-        <div class="lg:col-span-5 bento-card p-6 space-y-6">
-          <div class="flex items-center justify-between pb-3 border-b border-slate-100">
-            <span class="text-xs font-bold uppercase tracking-wider text-slate-500">The Agency Model Re-engineered</span>
-            <span class="text-[10px] font-mono text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200 font-semibold">Founder-Led</span>
+        <!-- Pitfall 2 -->
+        <div class="bento-card p-6 sm:p-8 space-y-4 border-t-4 border-t-amber-500">
+          <div class="w-12 h-12 rounded-2xl bg-amber-50 border border-amber-200 flex items-center justify-center text-amber-600 font-mono font-bold text-lg">
+            02
           </div>
-
-          <div class="space-y-4 text-xs">
-            <!-- Row 1 -->
-            <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 space-y-2">
-              <div class="flex items-center justify-between">
-                <span class="text-red-600 font-semibold flex items-center gap-1.5"><i data-lucide="x-circle" class="w-3.5 h-3.5"></i> Traditional Agencies</span>
-                <span class="text-emerald-700 font-semibold flex items-center gap-1.5"><i data-lucide="check-circle" class="w-3.5 h-3.5"></i> Dev Bhola</span>
-              </div>
-              <div class="grid grid-cols-2 gap-2 text-slate-600">
-                <div>Account pawned off to junior intern</div>
-                <div class="text-slate-900 font-semibold">Dev Bhola personally directs your account</div>
-              </div>
-            </div>
-
-            <!-- Row 2 -->
-            <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 space-y-2">
-              <div class="flex items-center justify-between">
-                <span class="text-red-600 font-semibold flex items-center gap-1.5"><i data-lucide="x-circle" class="w-3.5 h-3.5"></i> Traditional Agencies</span>
-                <span class="text-emerald-700 font-semibold flex items-center gap-1.5"><i data-lucide="check-circle" class="w-3.5 h-3.5"></i> Dev Bhola</span>
-              </div>
-              <div class="grid grid-cols-2 gap-2 text-slate-600">
-                <div>Celebrate vanity impressions &amp; CTR</div>
-                <div class="text-slate-900 font-semibold">Laser focus on Cash ROAS &amp; Net Margin</div>
-              </div>
-            </div>
-
-            <!-- Row 3 -->
-            <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 space-y-2">
-              <div class="flex items-center justify-between">
-                <span class="text-red-600 font-semibold flex items-center gap-1.5"><i data-lucide="x-circle" class="w-3.5 h-3.5"></i> Traditional Agencies</span>
-                <span class="text-emerald-700 font-semibold flex items-center gap-1.5"><i data-lucide="check-circle" class="w-3.5 h-3.5"></i> Dev Bhola</span>
-              </div>
-              <div class="grid grid-cols-2 gap-2 text-slate-600">
-                <div>Strict 6 to 12-month lock-in contracts</div>
-                <div class="text-slate-900 font-semibold">Agile month-to-month growth partnerships</div>
-              </div>
-            </div>
+          <h3 class="text-lg font-bold text-slate-900">Creative Ad Burnout &amp; Boring Hooks</h3>
+          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+            Running 2 static ads for 4 months guarantees diminishing returns. Without a systematic 3-second hook testing matrix, customer acquisition cost (CAC) inevitably doubles.
+          </p>
+          <div class="pt-2 text-xs font-semibold text-emerald-700 flex items-center gap-1.5">
+            <i data-lucide="check-circle-2" class="w-4 h-4"></i> The Dev Bhola Fix: Weekly UGC &amp; Angle Testing Sprints
           </div>
+        </div>
 
-          <div class="pt-2">
-            <a href="https://wa.me/916267777534?text=Hi%20Dev!%20I%20would%20like%20to%20work%20directly%20with%20you." target="_blank" class="w-full btn-modern-primary justify-center text-xs py-3">
-              <i data-lucide="message-circle" class="w-4 h-4"></i>
-              <span>Work Directly With Dev Bhola</span>
-            </a>
+        <!-- Pitfall 3 -->
+        <div class="bento-card p-6 sm:p-8 space-y-4 border-t-4 border-t-blue-500">
+          <div class="w-12 h-12 rounded-2xl bg-blue-50 border border-blue-200 flex items-center justify-center text-blue-600 font-mono font-bold text-lg">
+            03
+          </div>
+          <h3 class="text-lg font-bold text-slate-900">Broken Post-iOS Attribution Signals</h3>
+          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+            Relying solely on client-side browser cookies loses 30-40% of conversion events. Meta is blind to who is actually buying, forcing the AI to bid on low-intent clicks.
+          </p>
+          <div class="pt-2 text-xs font-semibold text-emerald-700 flex items-center gap-1.5">
+            <i data-lucide="check-circle-2" class="w-4 h-4"></i> The Dev Bhola Fix: 100% Match Quality Server-Side CAPI
           </div>
         </div>
 
       </div>
+    </section>
 
+    <!-- TRADITIONAL AGENCIES VS DEV BHOLA COMPARISON -->
+    <section class="py-20 bg-slate-100/70 border-y border-slate-200">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center max-w-2xl mx-auto space-y-3 mb-14">
+          <div class="badge-modern shadow-sm">
+            <i data-lucide="scale" class="w-3.5 h-3.5 text-blue-600"></i>
+            <span>The Agency Model Re-engineered</span>
+          </div>
+          <h2 class="text-3xl sm:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight">
+            Traditional Agency vs. Dev Bhola
+          </h2>
+          <p class="text-sm text-slate-600">
+            Why high-growth founders leave retainers with bloated agencies to partner with Dovix Media.
+          </p>
+        </div>
+
+        <div class="bento-card overflow-hidden shadow-lg border border-slate-200">
+          <div class="grid grid-cols-1 md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-slate-200">
+            
+            <!-- Traditional Agency Side -->
+            <div class="p-6 sm:p-10 bg-slate-50/70 space-y-6">
+              <div class="flex items-center justify-between pb-4 border-b border-slate-200">
+                <span class="text-sm font-bold text-red-600 uppercase tracking-wider flex items-center gap-2">
+                  <i data-lucide="x-circle" class="w-4 h-4"></i> Bloated Traditional Agency
+                </span>
+                <span class="text-xs text-slate-400 font-mono">The Old Way</span>
+              </div>
+
+              <div class="space-y-4 text-xs sm:text-sm text-slate-600">
+                <div class="flex items-start gap-3">
+                  <i data-lucide="x" class="w-4 h-4 text-red-500 shrink-0 mt-0.5"></i>
+                  <span><strong>Junior Interns:</strong> Your account is passed to entry-level hires with zero skin in the game.</span>
+                </div>
+                <div class="flex items-start gap-3">
+                  <i data-lucide="x" class="w-4 h-4 text-red-500 shrink-0 mt-0.5"></i>
+                  <span><strong>Vanity Metrics:</strong> Reports celebrate impressions and clicks while your bank balance drops.</span>
+                </div>
+                <div class="flex items-start gap-3">
+                  <i data-lucide="x" class="w-4 h-4 text-red-500 shrink-0 mt-0.5"></i>
+                  <span><strong>Rigid Lock-Ins:</strong> 6 to 12-month handcuffs with heavy penalties even if performance collapses.</span>
+                </div>
+                <div class="flex items-start gap-3">
+                  <i data-lucide="x" class="w-4 h-4 text-red-500 shrink-0 mt-0.5"></i>
+                  <span><strong>Slow Communication:</strong> Takes 48 hours and 3 account managers just to get an answer to a simple question.</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Dev Bhola / Dovix Media Side -->
+            <div class="p-6 sm:p-10 bg-white space-y-6">
+              <div class="flex items-center justify-between pb-4 border-b border-slate-200">
+                <span class="text-sm font-bold text-emerald-700 uppercase tracking-wider flex items-center gap-2">
+                  <i data-lucide="check-circle" class="w-4 h-4"></i> Dev Bhola &bull; Dovix Media
+                </span>
+                <span class="text-xs text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full border border-emerald-200 font-bold font-mono">Direct Founder Access</span>
+              </div>
+
+              <div class="space-y-4 text-xs sm:text-sm text-slate-700">
+                <div class="flex items-start gap-3">
+                  <i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i>
+                  <span><strong>Founder-Led Media Buying:</strong> Dev Bhola personally architects and manages your campaigns daily.</span>
+                </div>
+                <div class="flex items-start gap-3">
+                  <i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i>
+                  <span><strong>Net Cash ROAS:</strong> Obsessed with contribution margin, cash flow, and actual realized bank profit.</span>
+                </div>
+                <div class="flex items-start gap-3">
+                  <i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i>
+                  <span><strong>Agile Partnerships:</strong> Month-to-month growth model. We earn your business continuously every 30 days.</span>
+                </div>
+                <div class="flex items-start gap-3">
+                  <i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i>
+                  <span><strong>Direct WhatsApp Slack/Line:</strong> Direct access to Dev Bhola with sub-15 minute response times.</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Bottom Callout -->
+          <div class="p-6 bg-slate-900 text-white flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div>
+              <h4 class="text-sm sm:text-base font-bold">Ready for a founder-led growth partnership?</h4>
+              <p class="text-xs text-slate-300">Get a free teardown of your current ad account in 24 hours.</p>
+            </div>
+            <button class="trigger-audit-modal btn-modern-primary text-xs sm:text-sm py-3 px-6 whitespace-nowrap">
+              <span>Book Your Free Consultation &rarr;</span>
+            </button>
+          </div>
+        </div>
+
+      </div>
     </section>
 
     <!-- INTERACTIVE ROAS & REVENUE SIMULATOR (Indian Rupees ₹) -->
-    <section id="simulator" class="py-20 bg-slate-100/70 border-y border-slate-200 relative">
-      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        
-        <div class="text-center max-w-2xl mx-auto space-y-3 mb-12">
-          <div class="badge-modern shadow-sm">
-            <i data-lucide="calculator" class="w-3.5 h-3.5 text-blue-600"></i>
-            <span>Growth Modeling</span>
-          </div>
-          <h2 class="text-3xl sm:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight">
-            Simulate Your Revenue Lift
-          </h2>
-          <p class="text-sm text-slate-600">
-            Slide your current monthly Meta ad budget in Rupees (₹) to see projected returns based on our 4-year benchmark models.
-          </p>
+    <section id="simulator" class="py-24 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-2xl mx-auto space-y-3 mb-14">
+        <div class="badge-modern shadow-sm">
+          <i data-lucide="calculator" class="w-3.5 h-3.5 text-blue-600"></i>
+          <span>Financial Growth Modeling</span>
         </div>
-
-        <div class="bento-card p-6 sm:p-10 border border-slate-200">
-          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-            
-            <!-- Controls (6 cols) -->
-            <div class="lg:col-span-6 space-y-6">
-              
-              <!-- Spend Slider in ₹ -->
-              <div class="space-y-2">
-                <div class="flex justify-between items-center text-sm font-semibold">
-                  <span class="text-slate-700">Monthly Meta Ad Spend:</span>
-                  <span id="calc-spend-val" class="font-mono text-base font-bold text-blue-700 bg-blue-50 px-3 py-0.5 rounded-lg border border-blue-200">₹50,000/mo</span>
-                </div>
-                <input type="range" id="calc-spend" min="10000" max="1000000" step="10000" value="50000" class="range-slider-modern">
-                <div class="flex justify-between text-[11px] text-slate-500 font-mono">
-                  <span>₹10,000/mo</span>
-                  <span>₹5,00,000/mo</span>
-                  <span>₹10,00,000+/mo</span>
-                </div>
-              </div>
-
-              <!-- AOV Slider in ₹ -->
-              <div class="space-y-2">
-                <div class="flex justify-between items-center text-sm font-semibold">
-                  <span class="text-slate-700">Average Order Value (AOV):</span>
-                  <span id="calc-aov-val" class="font-mono text-base font-bold text-purple-700 bg-purple-50 px-3 py-0.5 rounded-lg border border-purple-200">₹1,500</span>
-                </div>
-                <input type="range" id="calc-aov" min="500" max="15000" step="100" value="1500" class="range-slider-modern">
-                <div class="flex justify-between text-[11px] text-slate-500 font-mono">
-                  <span>₹500</span>
-                  <span>₹7,500</span>
-                  <span>₹15,000+</span>
-                </div>
-              </div>
-
-              <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-600 flex items-center gap-3">
-                <i data-lucide="shield-alert" class="w-4 h-4 text-blue-600 shrink-0"></i>
-                <span>Projections derived from audited campaigns across D2C e-commerce, apparel, beauty, and lead generation.</span>
-              </div>
-
-            </div>
-
-            <!-- Result Cards (6 cols in ₹) -->
-            <div class="lg:col-span-6 bg-slate-900 rounded-2xl p-6 border border-slate-800 text-white space-y-6 shadow-xl">
-              <div class="flex items-center justify-between pb-3 border-b border-slate-800">
-                <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Projected Dovix Outcomes</span>
-                <span class="px-2 py-0.5 rounded text-[11px] font-mono text-emerald-400 bg-emerald-500/10">High Confidence</span>
-              </div>
-
-              <div class="grid grid-cols-2 gap-4">
-                <div class="p-4 rounded-xl bg-white/[0.04] border border-white/5">
-                  <span class="text-xs text-slate-400 block mb-1">Projected Top-Line</span>
-                  <div id="projected-revenue" class="text-2xl sm:text-3xl font-extrabold text-white font-mono">₹2,60,000</div>
-                  <span class="text-[10px] text-emerald-400 font-medium">Monthly Gross</span>
-                </div>
-
-                <div class="p-4 rounded-xl bg-white/[0.04] border border-white/5">
-                  <span class="text-xs text-slate-400 block mb-1">Target Blended ROAS</span>
-                  <div id="projected-roas" class="text-2xl sm:text-3xl font-extrabold text-blue-400 font-mono">5.2x</div>
-                  <span class="text-[10px] text-slate-400">Blended Multiplier</span>
-                </div>
-
-                <div class="p-4 rounded-xl bg-white/[0.04] border border-white/5">
-                  <span class="text-xs text-slate-400 block mb-1">Net Revenue Lift</span>
-                  <div id="net-profit-lift" class="text-xl sm:text-2xl font-bold text-emerald-400 font-mono">+₹1,60,000</div>
-                  <span class="text-[10px] text-slate-400">vs 2.0x Baseline</span>
-                </div>
-
-                <div class="p-4 rounded-xl bg-white/[0.04] border border-white/5">
-                  <span class="text-xs text-slate-400 block mb-1">Estimated Orders</span>
-                  <div id="estimated-orders" class="text-xl sm:text-2xl font-bold text-purple-400 font-mono">173 orders</div>
-                  <span class="text-[10px] text-slate-400">Per Month</span>
-                </div>
-              </div>
-
-              <button class="trigger-audit-modal w-full btn-modern-primary justify-center text-xs sm:text-sm py-3.5">
-                <span>Lock In These Projections &bull; Book Consultation &rarr;</span>
-              </button>
-            </div>
-
-          </div>
-        </div>
-
+        <h2 class="text-3xl sm:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight">
+          Simulate Your Revenue Lift
+        </h2>
+        <p class="text-sm text-slate-600">
+          Slide your current monthly Meta ad budget in Rupees (₹) to see projected returns based on our 4-year benchmark models.
+        </p>
       </div>
+
+      <div class="bento-card p-6 sm:p-10 border border-slate-200">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          
+          <!-- Controls (6 cols) -->
+          <div class="lg:col-span-6 space-y-6">
+            
+            <!-- Spend Slider in ₹ -->
+            <div class="space-y-2">
+              <div class="flex justify-between items-center text-sm font-semibold">
+                <span class="text-slate-700">Monthly Meta Ad Spend:</span>
+                <span id="calc-spend-val" class="font-mono text-base font-bold text-blue-700 bg-blue-50 px-3 py-0.5 rounded-lg border border-blue-200">₹50,000/mo</span>
+              </div>
+              <input type="range" id="calc-spend" min="10000" max="1000000" step="10000" value="50000" class="range-slider-modern">
+              <div class="flex justify-between text-[11px] text-slate-500 font-mono">
+                <span>₹10,000/mo</span>
+                <span>₹5,00,000/mo</span>
+                <span>₹10,00,000+/mo</span>
+              </div>
+            </div>
+
+            <!-- AOV Slider in ₹ -->
+            <div class="space-y-2">
+              <div class="flex justify-between items-center text-sm font-semibold">
+                <span class="text-slate-700">Average Order Value (AOV):</span>
+                <span id="calc-aov-val" class="font-mono text-base font-bold text-purple-700 bg-purple-50 px-3 py-0.5 rounded-lg border border-purple-200">₹1,500</span>
+              </div>
+              <input type="range" id="calc-aov" min="500" max="15000" step="100" value="1500" class="range-slider-modern">
+              <div class="flex justify-between text-[11px] text-slate-500 font-mono">
+                <span>₹500</span>
+                <span>₹7,500</span>
+                <span>₹15,000+</span>
+              </div>
+            </div>
+
+            <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-600 flex items-center gap-3">
+              <i data-lucide="shield-alert" class="w-4 h-4 text-blue-600 shrink-0"></i>
+              <span>Projections calibrated from audited campaigns across D2C e-commerce, apparel, beauty, and lead generation in India.</span>
+            </div>
+
+          </div>
+
+          <!-- Result Cards (6 cols in ₹) -->
+          <div class="lg:col-span-6 bg-slate-900 rounded-2xl p-6 border border-slate-800 text-white space-y-6 shadow-xl">
+            <div class="flex items-center justify-between pb-3 border-b border-slate-800">
+              <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Projected Dovix Outcomes</span>
+              <span class="px-2.5 py-0.5 rounded text-[11px] font-mono text-emerald-400 bg-emerald-500/10 font-bold">
+                High Confidence Model
+              </span>
+            </div>
+
+            <div class="grid grid-cols-2 gap-4">
+              <div class="p-4 rounded-xl bg-white/[0.04] border border-white/5">
+                <span class="text-xs text-slate-400 block mb-1">Projected Top-Line</span>
+                <div id="projected-revenue" class="text-2xl sm:text-3xl font-extrabold text-white font-mono">₹2,60,000</div>
+                <span class="text-[10px] text-emerald-400 font-medium">Monthly Gross</span>
+              </div>
+
+              <div class="p-4 rounded-xl bg-white/[0.04] border border-white/5">
+                <span class="text-xs text-slate-400 block mb-1">Target Blended ROAS</span>
+                <div id="projected-roas" class="text-2xl sm:text-3xl font-extrabold text-blue-400 font-mono">5.2x</div>
+                <span class="text-[10px] text-slate-400">Blended Multiplier</span>
+              </div>
+
+              <div class="p-4 rounded-xl bg-white/[0.04] border border-white/5">
+                <span class="text-xs text-slate-400 block mb-1">Net Revenue Lift</span>
+                <div id="net-profit-lift" class="text-xl sm:text-2xl font-bold text-emerald-400 font-mono">+₹1,60,000</div>
+                <span class="text-[10px] text-slate-400">vs 2.0x Baseline</span>
+              </div>
+
+              <div class="p-4 rounded-xl bg-white/[0.04] border border-white/5">
+                <span class="text-xs text-slate-400 block mb-1">Estimated Orders</span>
+                <div id="estimated-orders" class="text-xl sm:text-2xl font-bold text-purple-400 font-mono">173 orders</div>
+                <span class="text-[10px] text-slate-400">Per Month</span>
+              </div>
+            </div>
+
+            <button class="trigger-audit-modal w-full btn-modern-primary justify-center text-xs sm:text-sm py-3.5 shadow-lg">
+              <span>Lock In These Projections &bull; Book Consultation &rarr;</span>
+            </button>
+          </div>
+
+        </div>
+      </div>
+
     </section>
 
     <!-- CORE CAPABILITIES & SERVICES -->
@@ -504,13 +598,13 @@
       <div class="text-center max-w-2xl mx-auto space-y-3 mb-16">
         <div class="badge-modern shadow-sm">
           <i data-lucide="layers" class="w-3.5 h-3.5 text-purple-600"></i>
-          <span>Dovix Media Capabilities</span>
+          <span>Full-Stack Expertise</span>
         </div>
         <h2 class="text-3xl sm:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight">
-          Full-Stack Meta Ads Performance
+          How Dev Bhola Drives High ROAS
         </h2>
         <p class="text-sm text-slate-600">
-          We don't sell 20 different vanity services. We master the specific levers that produce scalable cash flow.
+          We don't sell 20 superficial services. We master the specific algorithmic and creative levers that produce scalable cash flow.
         </p>
       </div>
 
@@ -518,66 +612,66 @@
         
         <!-- Card 1 -->
         <div class="bento-card spotlight-card p-6 space-y-4">
-          <div class="w-10 h-10 rounded-xl bg-blue-50 border border-blue-200 flex items-center justify-center text-blue-600 shadow-sm">
-            <i data-lucide="target" class="w-5 h-5"></i>
+          <div class="w-12 h-12 rounded-xl bg-blue-50 border border-blue-200 flex items-center justify-center text-blue-600 shadow-sm">
+            <i data-lucide="target" class="w-6 h-6"></i>
           </div>
           <h3 class="text-lg font-bold text-slate-900">Advantage+ &amp; Broad Architecture</h3>
-          <p class="text-xs text-slate-600 leading-relaxed">
-            Eliminate micro-targeting bottlenecks. We structure accounts around Advantage+ Shopping, broad demographics, and machine-learning bidding to let Meta's AI find high-intent buyers.
+          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+            Eliminate micro-targeting bottlenecks. We structure accounts around Advantage+ Shopping, broad demographics, and machine-learning bidding to let Meta's AI find high-intent buyers at low CPMs.
           </p>
         </div>
 
         <!-- Card 2 -->
         <div class="bento-card spotlight-card p-6 space-y-4">
-          <div class="w-10 h-10 rounded-xl bg-purple-50 border border-purple-200 flex items-center justify-center text-purple-600 shadow-sm">
-            <i data-lucide="video" class="w-5 h-5"></i>
+          <div class="w-12 h-12 rounded-xl bg-purple-50 border border-purple-200 flex items-center justify-center text-purple-600 shadow-sm">
+            <i data-lucide="video" class="w-6 h-6"></i>
           </div>
           <h3 class="text-lg font-bold text-slate-900">Creative Testing &amp; UGC Scripting</h3>
-          <p class="text-xs text-slate-600 leading-relaxed">
-            Creative fatigue kills accounts. We develop scroll-stopping 3-second hooks, script native UGC creators, and run weekly A/B angle sprints that keep CPAs low as spend scales.
+          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+            Creative fatigue kills accounts. We develop scroll-stopping 3-second visual hooks, script native UGC creators, and run weekly A/B angle sprints that keep CPAs low as spend scales.
           </p>
         </div>
 
         <!-- Card 3 -->
         <div class="bento-card spotlight-card p-6 space-y-4">
-          <div class="w-10 h-10 rounded-xl bg-emerald-50 border border-emerald-200 flex items-center justify-center text-emerald-600 shadow-sm">
-            <i data-lucide="shopping-cart" class="w-5 h-5"></i>
+          <div class="w-12 h-12 rounded-xl bg-emerald-50 border border-emerald-200 flex items-center justify-center text-emerald-600 shadow-sm">
+            <i data-lucide="shopping-cart" class="w-6 h-6"></i>
           </div>
           <h3 class="text-lg font-bold text-slate-900">Landing Page &amp; Funnel Optimization</h3>
-          <p class="text-xs text-slate-600 leading-relaxed">
-            Sending traffic to a leaky bucket is expensive. We optimize your pre-purchase journey, bundle pricing, and checkout friction to systematically increase your Average Order Value (AOV).
+          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+            Sending paid traffic to a leaky bucket is expensive. We optimize your pre-purchase journey, bundle pricing, and checkout friction to systematically increase your Average Order Value (AOV).
           </p>
         </div>
 
         <!-- Card 4 -->
         <div class="bento-card spotlight-card p-6 space-y-4">
-          <div class="w-10 h-10 rounded-xl bg-cyan-50 border border-cyan-200 flex items-center justify-center text-cyan-600 shadow-sm">
-            <i data-lucide="database" class="w-5 h-5"></i>
+          <div class="w-12 h-12 rounded-xl bg-cyan-50 border border-cyan-200 flex items-center justify-center text-cyan-600 shadow-sm">
+            <i data-lucide="database" class="w-6 h-6"></i>
           </div>
           <h3 class="text-lg font-bold text-slate-900">Server-Side CAPI &amp; First-Party Signals</h3>
-          <p class="text-xs text-slate-600 leading-relaxed">
-            Post-iOS tracking loss ruins optimization. We implement server-side Conversions API (CAPI) with 100% match scores to feed clean purchase data directly to Meta's bidding engine.
+          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+            Post-iOS tracking loss ruins optimization. We implement server-side Conversions API (CAPI) with 100% match quality scores to feed clean purchase data directly to Meta's bidding engine.
           </p>
         </div>
 
         <!-- Card 5 -->
         <div class="bento-card spotlight-card p-6 space-y-4">
-          <div class="w-10 h-10 rounded-xl bg-pink-50 border border-pink-200 flex items-center justify-center text-pink-600 shadow-sm">
-            <i data-lucide="users" class="w-5 h-5"></i>
+          <div class="w-12 h-12 rounded-xl bg-pink-50 border border-pink-200 flex items-center justify-center text-pink-600 shadow-sm">
+            <i data-lucide="users" class="w-6 h-6"></i>
           </div>
           <h3 class="text-lg font-bold text-slate-900">High-Ticket Lead Generation</h3>
-          <p class="text-xs text-slate-600 leading-relaxed">
+          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
             For service businesses, coaches, and B2B: we build high-intent qualifying funnels and VSLs that screen out low-quality prospects and fill your calendar with vetted sales calls.
           </p>
         </div>
 
         <!-- Card 6 -->
         <div class="bento-card spotlight-card p-6 space-y-4">
-          <div class="w-10 h-10 rounded-xl bg-amber-50 border border-amber-200 flex items-center justify-center text-amber-600 shadow-sm">
-            <i data-lucide="stethoscope" class="w-5 h-5"></i>
+          <div class="w-12 h-12 rounded-xl bg-amber-50 border border-amber-200 flex items-center justify-center text-amber-600 shadow-sm">
+            <i data-lucide="sparkles" class="w-6 h-6"></i>
           </div>
           <h3 class="text-lg font-bold text-slate-900">Free 1-on-1 Consultation Call</h3>
-          <p class="text-xs text-slate-600 leading-relaxed">
+          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
             Dev Bhola personally inspects your historical ad accounts, pixel health, audience overlap, and creative drop-offs, identifying immediate wasted ad spend.
           </p>
         </div>
@@ -599,7 +693,7 @@
             Case Studies &amp; Transformations
           </h2>
           <p class="text-sm text-slate-600">
-            Real ad spend turned into predictable revenue across multiple categories.
+            Real ad spend turned into predictable revenue across multiple categories in India.
           </p>
         </div>
 
@@ -625,7 +719,7 @@
 
             <div>
               <h3 class="text-xl font-bold text-slate-900">GlowBotanics: Scaled to ₹9.2 Lakh/mo at 4.62x ROAS</h3>
-              <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+              <p class="text-xs sm:text-sm text-slate-600 mt-2 leading-relaxed">
                 Stuck at 1.7x ROAS and dying ad sets. Dev Bhola re-architected the account with UGC hook testing and bundle pricing, cutting CPA by 42%.
               </p>
             </div>
@@ -657,7 +751,7 @@
 
             <div>
               <h3 class="text-xl font-bold text-slate-900">AuraWear: Tripled Order Volume via Rapid Hook Sprints</h3>
-              <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+              <p class="text-xs sm:text-sm text-slate-600 mt-2 leading-relaxed">
                 Conquered rapid ad burnout by establishing an ongoing 8-creative/week testing engine with Instagram Reels placement optimization.
               </p>
             </div>
@@ -689,7 +783,7 @@
 
             <div>
               <h3 class="text-xl font-bold text-slate-900">Apex Mentorship: 1,450+ High-Net-Worth Qualified Calls</h3>
-              <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+              <p class="text-xs sm:text-sm text-slate-600 mt-2 leading-relaxed">
                 Replaced junk Facebook leads with a high-intent Instant Qualification Funnel + VSL pre-sell, reducing lead cost from ₹650 down to ₹180.
               </p>
             </div>
@@ -721,7 +815,7 @@
 
             <div>
               <h3 class="text-xl font-bold text-slate-900">LuxeHome: Consistent 4.15x ROAS on ₹3,500+ AOV Catalog</h3>
-              <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+              <p class="text-xs sm:text-sm text-slate-600 mt-2 leading-relaxed">
                 Selling luxury furniture requires high trust. Deployed educational founder reels and Advantage+ Dynamic Product Ads (DPA).
               </p>
             </div>
@@ -759,7 +853,7 @@
           The 4-Step Scaling Protocol
         </h2>
         <p class="text-sm text-slate-600">
-          How Dev Bhola takes brands from volatile ad spend to predictable profit.
+          How Dev Bhola takes ad accounts from volatile ad spend to predictable profit.
         </p>
       </div>
 
@@ -768,7 +862,7 @@
         <div class="bento-card p-6 space-y-3 border-t-4 border-t-blue-600">
           <span class="font-mono text-2xl font-extrabold text-blue-600">01</span>
           <h4 class="text-base font-bold text-slate-900">Unit Economics Audit</h4>
-          <p class="text-xs text-slate-600 leading-relaxed">
+          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
             We calculate your true break-even CPA, audit pixel tracking health, and analyze drop-offs in your sales funnel.
           </p>
         </div>
@@ -776,15 +870,15 @@
         <div class="bento-card p-6 space-y-3 border-t-4 border-t-purple-600">
           <span class="font-mono text-2xl font-extrabold text-purple-600">02</span>
           <h4 class="text-base font-bold text-slate-900">Creative Matrix Sprint</h4>
-          <p class="text-xs text-slate-600 leading-relaxed">
-            We script 3-second visual hooks, UGC story angles, and static carousels targeting your highest-converting avatars.
+          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+            We script 3-second visual hooks, UGC story angles, and static carousels targeting your highest-converting customer avatars.
           </p>
         </div>
 
         <div class="bento-card p-6 space-y-3 border-t-4 border-t-emerald-600">
           <span class="font-mono text-2xl font-extrabold text-emerald-600">03</span>
           <h4 class="text-base font-bold text-slate-900">Signal Optimization</h4>
-          <p class="text-xs text-slate-600 leading-relaxed">
+          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
             Controlled budget testing to feed Meta clean purchase data, isolate winning creatives, and establish benchmark CPAs.
           </p>
         </div>
@@ -792,7 +886,7 @@
         <div class="bento-card p-6 space-y-3 border-t-4 border-t-cyan-600">
           <span class="font-mono text-2xl font-extrabold text-cyan-600">04</span>
           <h4 class="text-base font-bold text-slate-900">Aggressive Scaling</h4>
-          <p class="text-xs text-slate-600 leading-relaxed">
+          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
             Deploy Advantage+ budget scaling, cost caps, and retention funnels to multiply revenue without deteriorating margins.
           </p>
         </div>
@@ -801,43 +895,102 @@
 
     </section>
 
-    <!-- FAQ ACCORDION -->
-    <section class="py-20 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+    <!-- ABOUT DEV BHOLA & THE DOVIX MEDIA STORY -->
+    <section id="about" class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 bg-slate-50/50">
       
-      <div class="text-center space-y-3 mb-12">
-        <h2 class="text-3xl font-extrabold text-slate-900 tracking-tight">Frequently Asked Questions</h2>
-        <p class="text-xs text-slate-500">Everything you need to know about working with Dev Bhola &amp; Dovix Media.</p>
+      <div class="max-w-2xl mb-12">
+        <div class="badge-modern mb-3 shadow-sm">
+          <i data-lucide="shield-check" class="w-3.5 h-3.5 text-blue-600"></i>
+          <span>The Founder's Journey</span>
+        </div>
+        <h2 class="text-3xl sm:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight">
+          Why I Built Dovix Media After 4 Years in the Trenches.
+        </h2>
       </div>
 
-      <div class="space-y-4">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
         
-        <div class="faq-item bento-card p-5">
-          <button class="faq-question w-full text-left flex items-center justify-between text-sm font-bold text-slate-900">
-            <span>How does working with Dev Bhola differ from hiring a big agency?</span>
-            <i data-lucide="chevron-down" class="faq-icon w-4 h-4 text-blue-600 shrink-0 transition-transform"></i>
-          </button>
-          <div class="faq-answer hidden text-xs text-slate-600 mt-3 pt-3 border-t border-slate-100 leading-relaxed">
-            At large agencies, junior interns manage your account. At Dovix Media, you get direct founder-level attention from <strong class="text-slate-900 font-semibold">Dev Bhola</strong> with 4+ years of hands-on media buying experience.
+        <!-- Story Narrative (7 cols) -->
+        <div class="lg:col-span-7 space-y-6 text-slate-600 leading-relaxed text-sm sm:text-base">
+          <p>
+            I am <strong class="text-slate-900 font-bold">Dev Bhola</strong>. Four years ago, I fell in love with the intersection of data analytics, behavioural psychology, and paid customer acquisition. When Apple dropped iOS 14.5 and the entire digital advertising landscape panicked, I didn't abandon paid ads—I dove deep into the mechanics of how Meta's machine learning actually operates.
+          </p>
+          <p>
+            Over the course of 48 months, I have personally managed and audited high-spending ad accounts. What I found was startling: <strong class="text-slate-900">traditional bloated marketing agencies were charging huge monthly retainers</strong> just to pass the client’s campaigns to untrained interns who let campaigns rot with ad fatigue.
+          </p>
+          <p>
+            That is why I created <strong class="text-blue-600 font-bold">Dovix Media</strong>. We are a specialized, agile growth partnership. When you work with Dovix Media, you get direct founder-level media buying expertise, ruthless creative testing sprints, and a relentless focus on bottom-line bank balance.
+          </p>
+
+          <!-- 4-Year Milestone Cards -->
+          <div class="pt-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="p-4 rounded-2xl bg-white border border-slate-200 shadow-sm space-y-1">
+              <span class="text-xs font-bold text-blue-600 font-mono">2022 &bull; Foundations</span>
+              <h4 class="text-sm font-bold text-slate-900">Algorithm &amp; Tracking Mastery</h4>
+              <p class="text-xs text-slate-500">Deep-dive into Meta Pixel, server-side CAPI events, and unit economics.</p>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-white border border-slate-200 shadow-sm space-y-1">
+              <span class="text-xs font-bold text-purple-600 font-mono">2023 &bull; Creative Engine</span>
+              <h4 class="text-sm font-bold text-slate-900">UGC &amp; Hook Testing Architecture</h4>
+              <p class="text-xs text-slate-500">Cracked 3-second hook variations and scaled D2C brands past multiple lakhs per month.</p>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-white border border-slate-200 shadow-sm space-y-1">
+              <span class="text-xs font-bold text-emerald-600 font-mono">2024 &bull; Dovix Media</span>
+              <h4 class="text-sm font-bold text-slate-900">Agency Launch &amp; Direct Access</h4>
+              <p class="text-xs text-slate-500">Founded Dovix Media to provide boutique, high-touch founder-to-founder scaling.</p>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-white border border-slate-200 shadow-sm space-y-1">
+              <span class="text-xs font-bold text-cyan-600 font-mono">2025-2026 &bull; High Scale</span>
+              <h4 class="text-sm font-bold text-slate-900">Advantage+ &amp; Broad Architecture</h4>
+              <p class="text-xs text-slate-500">Deploying automated AI testing matrices yielding reliable 4.5x - 7x ROAS.</p>
+            </div>
           </div>
         </div>
 
-        <div class="faq-item bento-card p-5">
-          <button class="faq-question w-full text-left flex items-center justify-between text-sm font-bold text-slate-900">
-            <span>What monthly budget is required to work with Dovix Media?</span>
-            <i data-lucide="chevron-down" class="faq-icon w-4 h-4 text-blue-600 shrink-0 transition-transform"></i>
-          </button>
-          <div class="faq-answer hidden text-xs text-slate-600 mt-3 pt-3 border-t border-slate-100 leading-relaxed">
-            We typically work with brands spending between <strong class="text-slate-900 font-semibold">₹30,000 to ₹10,00,000+/month</strong> on Meta Ads to allow sufficient algorithmic learning data.
+        <!-- Founder Direct Guarantee Bento (5 cols) -->
+        <div class="lg:col-span-5 bento-card p-6 sm:p-8 space-y-6">
+          <div class="flex items-center justify-between pb-3 border-b border-slate-100">
+            <span class="text-xs font-bold uppercase tracking-wider text-slate-500">The Dovix Promise</span>
+            <span class="text-[10px] font-mono text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200 font-bold">100% Guaranteed</span>
           </div>
-        </div>
 
-        <div class="faq-item bento-card p-5">
-          <button class="faq-question w-full text-left flex items-center justify-between text-sm font-bold text-slate-900">
-            <span>How fast can we expect improved ROAS?</span>
-            <i data-lucide="chevron-down" class="faq-icon w-4 h-4 text-blue-600 shrink-0 transition-transform"></i>
-          </button>
-          <div class="faq-answer hidden text-xs text-slate-600 mt-3 pt-3 border-t border-slate-100 leading-relaxed">
-            Initial audit fixes, CAPI tracking optimization, and hook testing take 7–14 days. Measurable ROAS improvements typically occur within the first 30 days.
+          <div class="space-y-4 text-xs sm:text-sm">
+            <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-1.5">
+              <h4 class="font-bold text-slate-900 flex items-center gap-2">
+                <i data-lucide="shield-check" class="w-4 h-4 text-emerald-600"></i> No Junior Staff Handling Your Account
+              </h4>
+              <p class="text-slate-600 text-xs">
+                Dev Bhola personally plans, reviews, and oversees your media budget every day.
+              </p>
+            </div>
+
+            <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-1.5">
+              <h4 class="font-bold text-slate-900 flex items-center gap-2">
+                <i data-lucide="check-circle" class="w-4 h-4 text-blue-600"></i> Rapid Weekly Creative Sprints
+              </h4>
+              <p class="text-slate-600 text-xs">
+                We never let your ad manager stagnate. Fresh angles, copy hooks, and visual formats every single week.
+              </p>
+            </div>
+
+            <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-1.5">
+              <h4 class="font-bold text-slate-900 flex items-center gap-2">
+                <i data-lucide="zap" class="w-4 h-4 text-purple-600"></i> Direct Line &amp; Real Transparency
+              </h4>
+              <p class="text-slate-600 text-xs">
+                Direct WhatsApp contact with sub-15 minute responses. Zero fluff, 100% honesty on numbers.
+              </p>
+            </div>
+          </div>
+
+          <div class="pt-2">
+            <a href="https://wa.me/916267777534?text=Hi%20Dev!%20I%20would%20like%20to%20work%20directly%20with%20you." target="_blank" class="w-full btn-modern-primary justify-center text-xs py-3.5 shadow-lg">
+              <i data-lucide="message-circle" class="w-4 h-4"></i>
+              <span>Work Directly With Dev Bhola</span>
+            </a>
           </div>
         </div>
 
@@ -845,45 +998,179 @@
 
     </section>
 
-    <!-- FINAL CALL TO ACTION & FREE CONSULTATION -->
-    <section class="py-24 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="bento-card p-8 sm:p-14 text-center space-y-6 border border-blue-200 bg-white relative overflow-hidden shadow-xl">
+    <!-- TESTIMONIALS & FOUNDER PRAISE -->
+    <section class="py-20 bg-white border-y border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
-        <div class="badge-modern mx-auto shadow-sm">
+        <div class="text-center max-w-2xl mx-auto space-y-3 mb-14">
+          <div class="badge-modern shadow-sm">
+            <i data-lucide="message-square" class="w-3.5 h-3.5 text-blue-600"></i>
+            <span>Client Feedback</span>
+          </div>
+          <h2 class="text-3xl sm:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight">
+            What Founders Say About Dev
+          </h2>
+          <p class="text-sm text-slate-600">
+            Real feedback from brand owners and growth marketers scaling on Meta.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          
+          <div class="bento-card p-6 space-y-4">
+            <div class="text-amber-500 text-sm">★★★★★</div>
+            <p class="text-xs sm:text-sm text-slate-700 leading-relaxed italic">
+              &ldquo;We were burning money with an expensive agency in Delhi. Dev came in, restructured our Advantage+ campaigns within 7 days, and cut our CPA in half. Our ROAS went from 1.8x to 4.6x.&rdquo;
+            </p>
+            <div class="pt-2 border-t border-slate-100 flex items-center justify-between text-xs">
+              <div>
+                <strong class="text-slate-900 block font-bold">Rohan Mehta</strong>
+                <span class="text-slate-500">Founder, GlowBotanics</span>
+              </div>
+              <span class="text-[10px] bg-emerald-50 text-emerald-700 px-2 py-0.5 rounded font-bold font-mono">D2C Skincare</span>
+            </div>
+          </div>
+
+          <div class="bento-card p-6 space-y-4">
+            <div class="text-amber-500 text-sm">★★★★★</div>
+            <p class="text-xs sm:text-sm text-slate-700 leading-relaxed italic">
+              &ldquo;Dev Bhola's creative testing methodology is on another level. The 3-second hook variations he scripted gave us our highest-selling weekend in brand history. Direct WhatsApp access is a game changer.&rdquo;
+            </p>
+            <div class="pt-2 border-t border-slate-100 flex items-center justify-between text-xs">
+              <div>
+                <strong class="text-slate-900 block font-bold">Vikram S.</strong>
+                <span class="text-slate-500">Co-Founder, AuraWear</span>
+              </div>
+              <span class="text-[10px] bg-purple-50 text-purple-700 px-2 py-0.5 rounded font-bold font-mono">Fashion D2C</span>
+            </div>
+          </div>
+
+          <div class="bento-card p-6 space-y-4">
+            <div class="text-amber-500 text-sm">★★★★★</div>
+            <p class="text-xs sm:text-sm text-slate-700 leading-relaxed italic">
+              &ldquo;We needed high-ticket buyers, not tire-kickers. Dev's qualification funnel brought down our cost per qualified call from ₹650 to ₹180 while increasing our show-up rate to 85%. He knows his craft inside out.&rdquo;
+            </p>
+            <div class="pt-2 border-t border-slate-100 flex items-center justify-between text-xs">
+              <div>
+                <strong class="text-slate-900 block font-bold">Ananya Patel</strong>
+                <span class="text-slate-500">Director, Apex Mentorship</span>
+              </div>
+              <span class="text-[10px] bg-blue-50 text-blue-700 px-2 py-0.5 rounded font-bold font-mono">High-Ticket Lead Gen</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- FAQ ACCORDION -->
+    <section id="faq" class="py-24 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center space-y-3 mb-14">
+        <div class="badge-modern shadow-sm">
+          <i data-lucide="help-circle" class="w-3.5 h-3.5 text-blue-600"></i>
+          <span>Got Questions?</span>
+        </div>
+        <h2 class="text-3xl sm:text-5xl font-extrabold text-slate-900 tracking-tight">Frequently Asked Questions</h2>
+        <p class="text-xs sm:text-sm text-slate-500">Everything you need to know about partnering with Dev Bhola &amp; Dovix Media.</p>
+      </div>
+
+      <div class="space-y-4">
+        
+        <div class="faq-item bento-card p-5 sm:p-6">
+          <button class="faq-question w-full text-left flex items-center justify-between text-sm sm:text-base font-bold text-slate-900">
+            <span>How does working with Dev Bhola differ from hiring a big agency?</span>
+            <i data-lucide="chevron-down" class="faq-icon w-4 h-4 text-blue-600 shrink-0 transition-transform"></i>
+          </button>
+          <div class="faq-answer hidden text-xs sm:text-sm text-slate-600 mt-3 pt-3 border-t border-slate-100 leading-relaxed">
+            At traditional marketing agencies, your ad account is usually pawned off to junior interns who manage dozens of accounts simultaneously. At Dovix Media, you get direct, dedicated founder-level media buying from <strong class="text-slate-900 font-bold">Dev Bhola</strong> with 4+ years of hands-on experience and ₹3.5 Cr+ in managed ad spend.
+          </div>
+        </div>
+
+        <div class="faq-item bento-card p-5 sm:p-6">
+          <button class="faq-question w-full text-left flex items-center justify-between text-sm sm:text-base font-bold text-slate-900">
+            <span>What monthly budget is required to work together?</span>
+            <i data-lucide="chevron-down" class="faq-icon w-4 h-4 text-blue-600 shrink-0 transition-transform"></i>
+          </button>
+          <div class="faq-answer hidden text-xs sm:text-sm text-slate-600 mt-3 pt-3 border-t border-slate-100 leading-relaxed">
+            We typically partner with brands spending between <strong class="text-slate-900 font-bold">₹30,000 to ₹10,00,000+/month</strong> on Meta Ads. This threshold ensures Meta's algorithm gathers enough conversion signals weekly for rapid statistical optimization.
+          </div>
+        </div>
+
+        <div class="faq-item bento-card p-5 sm:p-6">
+          <button class="faq-question w-full text-left flex items-center justify-between text-sm sm:text-base font-bold text-slate-900">
+            <span>How quickly can we expect measurable ROAS improvements?</span>
+            <i data-lucide="chevron-down" class="faq-icon w-4 h-4 text-blue-600 shrink-0 transition-transform"></i>
+          </button>
+          <div class="faq-answer hidden text-xs sm:text-sm text-slate-600 mt-3 pt-3 border-t border-slate-100 leading-relaxed">
+            Initial audit fixes, Server-Side CAPI tracking optimization, and first-wave hook testing take 7–14 days. Measurable ROAS lifts and CPA stabilization consistently occur within the first 30 days.
+          </div>
+        </div>
+
+        <div class="faq-item bento-card p-5 sm:p-6">
+          <button class="faq-question w-full text-left flex items-center justify-between text-sm sm:text-base font-bold text-slate-900">
+            <span>Do we need to sign a long 6 to 12-month contract?</span>
+            <i data-lucide="chevron-down" class="faq-icon w-4 h-4 text-blue-600 shrink-0 transition-transform"></i>
+          </button>
+          <div class="faq-answer hidden text-xs sm:text-sm text-slate-600 mt-3 pt-3 border-t border-slate-100 leading-relaxed">
+            No! We believe in performance-based alignment. All Dovix Media partnerships are agile, month-to-month agreements. We earn your trust and partnership every 30 days through transparent reporting and positive bank margins.
+          </div>
+        </div>
+
+        <div class="faq-item bento-card p-5 sm:p-6">
+          <button class="faq-question w-full text-left flex items-center justify-between text-sm sm:text-base font-bold text-slate-900">
+            <span>What happens during the Free 1-on-1 Consultation Call?</span>
+            <i data-lucide="chevron-down" class="faq-icon w-4 h-4 text-blue-600 shrink-0 transition-transform"></i>
+          </button>
+          <div class="faq-answer hidden text-xs sm:text-sm text-slate-600 mt-3 pt-3 border-t border-slate-100 leading-relaxed">
+            Dev Bhola reviews your ad manager live on screen. He inspects your creative drop-off rates, audience overlap, CAPI event match quality, and unit economics to show you exactly where money is leaking and how to fix it immediately.
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- FINAL CALL TO ACTION: FREE CONSULTATION -->
+    <section class="py-24 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bento-card p-8 sm:p-14 text-center space-y-6 border border-blue-200 bg-white relative overflow-hidden shadow-2xl">
+        
+        <div class="badge-modern badge-emerald mx-auto shadow-sm">
           <span class="pulsing-indicator"></span>
-          <span>1-on-1 Free Strategy Consultation</span>
+          <span>Only 2 Client Spots Left This Month</span>
         </div>
 
         <h2 class="text-3xl sm:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight max-w-2xl mx-auto">
-          Ready to Scale Your Brand Beyond 7-Figures?
+          Ready to Scale Your Brand to 7-Figures Profitably?
         </h2>
 
-        <p class="text-sm sm:text-base text-slate-600 max-w-xl mx-auto">
-          Dev Bhola will personally inspect your ad account, identify where budget is bleeding, and provide a clear 90-day scaling roadmap.
+        <p class="text-sm sm:text-base text-slate-600 max-w-xl mx-auto leading-relaxed">
+          Book a free 1-on-1 consultation with Dev Bhola. We will inspect your ad account, uncover wasted spend, and give you a clear 90-day growth roadmap.
         </p>
 
-        <!-- FREE CONSULTATION CTA -->
+        <!-- CTA Action Buttons -->
         <div class="pt-3 flex flex-wrap items-center justify-center gap-4">
-          <button class="trigger-audit-modal btn-modern-primary text-sm sm:text-base px-9 py-4 font-bold shadow-lg">
+          <button class="trigger-audit-modal btn-modern-primary text-sm sm:text-base px-9 py-4 font-bold shadow-xl">
             <i data-lucide="calendar" class="w-4 h-4"></i>
-            <span>Book Free Consultation</span>
+            <span>Book Free Consultation Call</span>
           </button>
           
           <a href="https://wa.me/916267777534?text=Hi%20Dev!%20I%20would%20like%20to%20discuss%20scaling%20our%20Meta%20Ads." 
              target="_blank" 
-             class="btn-modern-ghost text-sm sm:text-base px-8 py-4 text-emerald-700 border-emerald-300 hover:bg-emerald-50">
+             class="btn-modern-ghost btn-whatsapp-glow text-sm sm:text-base px-8 py-4">
             <i data-lucide="message-circle" class="w-4 h-4 text-emerald-600"></i>
             <span>WhatsApp: +91 62677 77534</span>
           </a>
         </div>
 
         <p class="text-xs text-slate-500 pt-2">
-          Direct Email: <a href="mailto:devbhola.in@gmail.com" class="text-blue-600 underline font-semibold">devbhola.in@gmail.com</a>
+          Direct Email: <a href="mailto:devbhola.in@gmail.com" class="text-blue-600 underline font-bold">devbhola.in@gmail.com</a> &bull; 100% Confidential
         </p>
       </div>
     </section>
 
-    <!-- CLEAN MINIMALIST FOOTER -->
+    <!-- CLEAN MODERN FOOTER -->
     <footer class="border-t border-slate-200 py-14 bg-white">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
@@ -892,12 +1179,12 @@
           <!-- Col 1: Brand Info -->
           <div class="md:col-span-2 space-y-3">
             <div class="flex items-center gap-3">
-              <div class="w-7 h-7 rounded-full bg-blue-600 flex items-center justify-center text-white font-bold text-xs">
-                DB
+              <div class="w-8 h-8 rounded-full overflow-hidden p-[1px] bg-blue-600 shadow-md shadow-blue-500/20 shrink-0">
+                <img src="assets/favicon.png" alt="Dev Bhola Logo" class="w-full h-full object-cover rounded-full">
               </div>
               <span class="font-extrabold text-slate-900 tracking-wider text-base">DEV BHOLA</span>
               <span class="text-slate-300">&bull;</span>
-              <span class="text-xs text-slate-500">Dovix Media</span>
+              <span class="text-xs text-slate-500 font-semibold">Dovix Media</span>
             </div>
             <p class="text-xs text-slate-500 max-w-sm leading-relaxed">
               Performance marketing agency founded by Dev Bhola. 4+ years scaling 7-figure brands with high-ROAS Meta Ads and creative strategy.
@@ -906,33 +1193,34 @@
 
           <!-- Col 2: Navigation -->
           <div>
-            <h5 class="text-xs font-bold uppercase tracking-wider text-slate-900 mb-3">Navigation</h5>
-            <ul class="text-xs space-y-2 text-slate-600">
+            <h5 class="text-xs font-bold uppercase tracking-wider text-slate-900 mb-3">Quick Navigation</h5>
+            <ul class="text-xs space-y-2 text-slate-600 font-medium">
               <li><a href="#about" class="hover:text-blue-600 transition">About Dev Bhola</a></li>
               <li><a href="#services" class="hover:text-blue-600 transition">Agency Capabilities</a></li>
               <li><a href="#simulator" class="hover:text-blue-600 transition">ROAS Simulator</a></li>
               <li><a href="#case-studies" class="hover:text-blue-600 transition">Case Studies</a></li>
+              <li><a href="#process" class="hover:text-blue-600 transition">4-Step Engine</a></li>
             </ul>
           </div>
 
           <!-- Col 3: Direct Connect -->
           <div>
-            <h5 class="text-xs font-bold uppercase tracking-wider text-slate-900 mb-3">Direct Contact</h5>
-            <ul class="text-xs space-y-2.5 text-slate-700 font-mono">
+            <h5 class="text-xs font-bold uppercase tracking-wider text-slate-900 mb-3">Direct Founder Contact</h5>
+            <ul class="text-xs space-y-2.5 text-slate-700">
               <li>
-                <a href="mailto:devbhola.in@gmail.com" class="hover:text-blue-600 flex items-center gap-2 transition font-sans">
+                <a href="mailto:devbhola.in@gmail.com" class="hover:text-blue-600 flex items-center gap-2 transition font-medium">
                   <i data-lucide="mail" class="w-4 h-4 text-blue-600"></i>
                   <span>devbhola.in@gmail.com</span>
                 </a>
               </li>
               <li>
-                <a href="https://wa.me/916267777534" target="_blank" class="hover:text-emerald-700 flex items-center gap-2 transition font-sans">
+                <a href="https://wa.me/916267777534" target="_blank" class="hover:text-emerald-700 flex items-center gap-2 transition font-medium">
                   <i data-lucide="message-circle" class="w-4 h-4 text-emerald-600"></i>
                   <span>+91 62677 77534 (WhatsApp)</span>
                 </a>
               </li>
               <li>
-                <a href="tel:+916267777534" class="hover:text-purple-700 flex items-center gap-2 transition font-sans">
+                <a href="tel:+916267777534" class="hover:text-purple-700 flex items-center gap-2 transition font-medium">
                   <i data-lucide="phone" class="w-4 h-4 text-purple-600"></i>
                   <span>+91 62677 77534 (Call)</span>
                 </a>
@@ -947,8 +1235,8 @@
             &copy; 2026 Dev Bhola &bull; Dovix Media. All rights reserved.
           </div>
           <div class="flex items-center gap-6">
-            <button class="trigger-audit-modal hover:text-blue-600 transition">Book Free Consultation</button>
-            <a href="https://wa.me/916267777534" target="_blank" class="hover:text-emerald-600 transition">WhatsApp Dev</a>
+            <button class="trigger-audit-modal hover:text-blue-600 transition font-medium">Book Free Consultation</button>
+            <a href="https://wa.me/916267777534" target="_blank" class="hover:text-emerald-600 transition font-medium">WhatsApp Dev</a>
           </div>
         </div>
 
@@ -957,12 +1245,26 @@
 
   </main>
 
+  <!-- STICKY BOTTOM MOBILE CONVERSION BAR -->
+  <aside class="mobile-sticky-bar" aria-label="Quick Contact Actions">
+    <a href="https://wa.me/916267777534?text=Hi%20Dev!%20Let's%20connect%20regarding%20Meta%20Ads." 
+       target="_blank" 
+       class="flex-1 inline-flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-xs font-bold shadow-sm">
+      <i data-lucide="message-circle" class="w-3.5 h-3.5 text-emerald-600"></i>
+      <span>WhatsApp</span>
+    </a>
+    <button class="trigger-audit-modal flex-1 btn-modern-primary navbar-cta-btn justify-center py-2.5 text-xs font-bold">
+      <i data-lucide="calendar" class="w-3.5 h-3.5"></i>
+      <span>Free Consult</span>
+    </button>
+  </aside>
+
   <!-- INTERACTIVE MODAL: FREE CONSULTATION INTAKE -->
   <div id="audit-modal" class="modal-overlay">
     <div class="modal-content p-6 sm:p-8 relative">
       
       <!-- Close Button -->
-      <button id="close-modal-btn" class="absolute top-5 right-5 text-slate-400 hover:text-slate-900 p-1.5 rounded-lg hover:bg-slate-100 transition">
+      <button id="close-modal-btn" class="absolute top-5 right-5 text-slate-400 hover:text-slate-900 p-1.5 rounded-lg hover:bg-slate-100 transition" aria-label="Close modal">
         <i data-lucide="x" class="w-5 h-5"></i>
       </button>
 
@@ -971,7 +1273,7 @@
           <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
           <span>Direct Founder Consultation</span>
         </div>
-        <h3 class="text-2xl font-bold text-slate-900">Book Your Free Consultation</h3>
+        <h3 class="text-2xl font-bold text-slate-900">Book Your Free Consultation Call</h3>
         <p class="text-xs text-slate-600">
           Dev Bhola will analyze your ad manager, creative hooks, and pixel health to uncover wasted ad spend and scale your ROAS.
         </p>
@@ -981,7 +1283,7 @@
       <form id="meta-audit-form" class="space-y-4 text-left">
         <div>
           <label class="block text-xs font-semibold text-slate-700 mb-1" for="audit-name">Your Full Name *</label>
-          <input type="text" id="audit-name" required placeholder="e.g. Alex" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-3.5 py-2.5 text-sm text-slate-900 focus:outline-none focus:border-blue-600 transition">
+          <input type="text" id="audit-name" required placeholder="e.g. Alex Sharma" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-3.5 py-2.5 text-sm text-slate-900 focus:outline-none focus:border-blue-600 transition">
         </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -1007,8 +1309,8 @@
         </div>
 
         <div>
-          <label class="block text-xs font-semibold text-slate-700 mb-1" for="audit-goals">Current Biggest Challenge / Goal</label>
-          <textarea id="audit-goals" rows="3" placeholder="e.g. ROAS dropped, creative fatigue, high CAC..." class="w-full bg-slate-50 border border-slate-200 rounded-xl px-3.5 py-2.5 text-sm text-slate-900 focus:outline-none focus:border-blue-600 transition"></textarea>
+          <label class="block text-xs font-semibold text-slate-700 mb-1" for="audit-goals">Current Biggest Challenge / Bottleneck</label>
+          <textarea id="audit-goals" rows="3" placeholder="e.g. ROAS dropped, creative fatigue, high CAC, scaling past ₹2L/mo..." class="w-full bg-slate-50 border border-slate-200 rounded-xl px-3.5 py-2.5 text-sm text-slate-900 focus:outline-none focus:border-blue-600 transition"></textarea>
         </div>
 
         <button type="submit" class="w-full btn-modern-primary justify-center py-3.5 text-sm font-bold mt-2 shadow-lg">
@@ -1016,7 +1318,7 @@
         </button>
 
         <p class="text-[11px] text-center text-slate-500">
-          🔒 100% confidential. Dev will personally review your store and reply within 24-48 hours.
+          🔒 100% confidential. Dev will personally review your store and reply within 24 hours.
         </p>
       </form>
 
@@ -1032,7 +1334,7 @@
         <div class="pt-2">
           <a id="wa-forward-btn" href="https://wa.me/916267777534" target="_blank" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-emerald-600 text-white font-bold text-xs hover:bg-emerald-500 transition shadow-lg shadow-emerald-600/25">
             <i data-lucide="message-circle" class="w-4 h-4"></i>
-            <span>Send Details On WhatsApp to Dev (+91 62677 77534) &rarr;</span>
+            <span>Forward Details to Dev on WhatsApp &rarr;</span>
           </a>
         </div>
       </div>

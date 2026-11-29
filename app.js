@@ -70,8 +70,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const spend = parseFloat(spendSlider.value) || 50000;
     const aov = parseFloat(aovSlider.value) || 1500;
 
-    spendDisplay.textContent = `₹${spend.toLocaleString('en-IN')}/mo`;
-    aovDisplay.textContent = `₹${aov.toLocaleString('en-IN')}`;
+    if (spendDisplay) spendDisplay.textContent = `₹${spend.toLocaleString('en-IN')}/mo`;
+    if (aovDisplay) aovDisplay.textContent = `₹${aov.toLocaleString('en-IN')}`;
 
     // Dynamic performance scaling model
     let benchmarkRoas = 5.2;
@@ -108,7 +108,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const filter = btn.getAttribute('data-filter');
 
       caseCards.forEach(card => {
-        const category = card.getAttribute('data-category');
+        const category = card.getAttribute('data-category') || '';
         if (filter === 'all' || category.includes(filter)) {
           card.style.display = 'block';
           card.style.opacity = '0';
@@ -248,45 +248,60 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // 7. Dynamic Number Counters
+  // 7. Dynamic Number Counters with IntersectionObserver
   const countUpEls = document.querySelectorAll('.count-up');
   let hasAnimated = false;
 
-  function runCounters() {
+  function startCountAnimation() {
     if (hasAnimated) return;
+    hasAnimated = true;
 
-    const targetSection = document.getElementById('metrics-strip') || document.getElementById('about');
-    if (!targetSection) return;
+    countUpEls.forEach(el => {
+      const target = parseFloat(el.getAttribute('data-target'));
+      const prefix = el.getAttribute('data-prefix') || '';
+      const suffix = el.getAttribute('data-suffix') || '';
+      const decimals = parseInt(el.getAttribute('data-decimals') || '0', 10);
+      const duration = 1800;
+      const start = performance.now();
 
-    const rect = targetSection.getBoundingClientRect();
-    if (rect.top <= window.innerHeight * 0.9) {
-      hasAnimated = true;
-      countUpEls.forEach(el => {
-        const target = parseFloat(el.getAttribute('data-target'));
-        const prefix = el.getAttribute('data-prefix') || '';
-        const suffix = el.getAttribute('data-suffix') || '';
-        const decimals = parseInt(el.getAttribute('data-decimals') || '0', 10);
-        const duration = 1800;
-        const start = performance.now();
+      function step(now) {
+        const progress = Math.min((now - start) / duration, 1);
+        const easeOut = 1 - Math.pow(1 - progress, 3);
+        const current = (easeOut * target).toFixed(decimals);
 
-        function step(now) {
-          const progress = Math.min((now - start) / duration, 1);
-          const easeOut = 1 - Math.pow(1 - progress, 3);
-          const current = (easeOut * target).toFixed(decimals);
+        el.textContent = `${prefix}${current}${suffix}`;
 
-          el.textContent = `${prefix}${current}${suffix}`;
-
-          if (progress < 1) {
-            requestAnimationFrame(step);
-          } else {
-            el.textContent = `${prefix}${target.toFixed(decimals)}${suffix}`;
-          }
+        if (progress < 1) {
+          requestAnimationFrame(step);
+        } else {
+          el.textContent = `${prefix}${target.toFixed(decimals)}${suffix}`;
         }
-        requestAnimationFrame(step);
-      });
-    }
+      }
+      requestAnimationFrame(step);
+    });
   }
 
-  window.addEventListener('scroll', runCounters);
-  runCounters();
+  const targetSection = document.getElementById('metrics-strip');
+  if (targetSection && 'IntersectionObserver' in window) {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          startCountAnimation();
+          observer.disconnect();
+        }
+      });
+    }, { threshold: 0.2 });
+    observer.observe(targetSection);
+  } else {
+    // Fallback for older browsers
+    window.addEventListener('scroll', () => {
+      if (!hasAnimated && targetSection) {
+        const rect = targetSection.getBoundingClientRect();
+        if (rect.top <= window.innerHeight * 0.9) {
+          startCountAnimation();
+        }
+      }
+    });
+    startCountAnimation();
+  }
 });
